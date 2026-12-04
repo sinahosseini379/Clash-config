@@ -1,15 +1,59 @@
 {
   "outbounds": [
     {
-      "name": "%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Sofia%20%28Rayon%20Mladost%29%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%A8%F0%9F%87%BF%20Czechia%2C%20Prague%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "194.147.88.91",
-      "port": 20116,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "server": "144.31.174.14",
+      "port": 2083,
+      "uuid": "7c234ee9-26f2-4412-b2ef-63330ebb3706",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "144.31.174.14"
+    },
+    {
+      "name": "%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%28Lasnam%C3%A4e%20linnaosa%29%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "168.113.141.142",
+      "port": 443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
       "tls": false,
       "flow": "xtls-rprx-vision",
-      "network": "raw",
-      "servername": "194.147.88.91"
+      "network": "tcp",
+      "servername": "168.113.141.142"
+    },
+    {
+      "name": "%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "153.51.181.39",
+      "port": 8456,
+      "uuid": "45e72885-29f1-4c0c-9438-25bf94be843f",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "153.51.181.39"
+    },
+    {
+      "name": "%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "167.17.64.42",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "167.17.64.42"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "152.53.182.222",
+      "port": 8443,
+      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "152.53.182.222"
     },
     {
       "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
@@ -42,7 +86,29 @@
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "servername": "www.github.com"
+      "servername": "152.53.182.222"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "152.53.182.222",
+      "port": 8443,
+      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "152.53.182.222"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "152.53.182.222",
+      "port": 8443,
+      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "152.53.182.222"
     },
     {
       "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
@@ -78,50 +144,72 @@
       "servername": "152.53.182.222"
     },
     {
-      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "152.53.182.222",
+      "server": "cloud-de04.dynv6.net",
       "port": 8443,
-      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "servername": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+      "servername": "cloud-de04.dynv6.net"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "177.3.213.177",
+      "port": 8444,
+      "uuid": "43add026-128a-47d3-a403-b3875b4638db",
+      "tls": false,
+      "flow": null,
+      "network": "grpc",
+      "servername": "177.3.213.177"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "177.3.213.177",
+      "port": 8444,
+      "uuid": "43add026-128a-47d3-a403-b3875b4638db",
+      "tls": false,
+      "flow": null,
+      "network": "grpc",
+      "servername": "177.3.213.177"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "191.217.215.228",
+      "port": 2096,
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "st3b6e5.rumedia-cdn.com"
+    },
+    {
+      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "191.217.215.228",
+      "port": 2096,
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "st3b6e5.rumedia-cdn.com"
     },
     {
       "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D",
       "type": "vless",
       "server": "demsnp.welnax.ir",
       "port": 2087,
-      "uuid": "235a314a-d480-520e-fcd2-9820cc7b57b9",
+      "uuid": "31824124-1c4b-fa74-1498-d265bc34eb18",
       "tls": true,
       "flow": null,
       "network": "xhttp",
       "servername": "demsnp.welnax.ir"
     },
     {
-      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Bergen-Enkheim%29%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "demsnp.welnax.ir",
-      "port": 2087,
-      "uuid": "cf333cda-0935-5b11-3b59-2617f7f59afd",
-      "tls": true,
-      "flow": null,
-      "network": "xhttp",
-      "servername": "demsnp.welnax.ir"
-    },
-    {
-      "name": "%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "188.114.97.6",
-      "port": 443,
-      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
-      "tls": true,
-      "flow": null,
-      "network": "xhttp",
-      "servername": "crm.dpdns.org"
-    },
-    {
       "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
       "type": "vless",
       "server": "168.113.143.31",
@@ -153,17 +241,6 @@
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "servername": "168.113.143.31"
-    },
-    {
-      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "217.60.57.76",
-      "port": 8443,
-      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "217.60.57.76"
     },
     {
       "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
@@ -193,54 +270,43 @@
       "server": "217.60.57.76",
       "port": 8443,
       "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "glyphs.larchstatic.com"
-    },
-    {
-      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "217.60.57.76",
-      "port": 8443,
-      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "217.60.57.76"
-    },
-    {
-      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Milan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "82.118.16.187",
-      "port": 443,
-      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "raw",
-      "servername": "82.118.16.187"
+      "servername": "217.60.57.76"
     },
     {
-      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Milan%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "82.118.16.187",
-      "port": 443,
-      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
+      "server": "217.60.57.76",
+      "port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "servername": "www.cloudflare.com"
+      "servername": "glyphs.larchstatic.com"
     },
     {
-      "name": "%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%AE%F0%9F%87%B9%20Italy%2C%20Castel%20Maggiore%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "195.123.213.28",
-      "port": 443,
-      "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
+      "server": "217.60.57.76",
+      "port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "servername": "195.123.213.28"
+      "servername": "217.60.57.76"
+    },
+    {
+      "name": "%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "138.199.55.246",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "138.199.55.246"
     },
     {
       "name": "%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D",
@@ -298,6 +364,28 @@
       "servername": "62.93.166.168"
     },
     {
+      "name": "%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Vaxjo%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "ru.cutemedia.lol",
+      "port": 22939,
+      "uuid": "85d2405d-7433-4536-82e3-d9aaab5330e5",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "se-isp.bovpn.sbs"
+    },
+    {
+      "name": "%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Vaxjo%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "ru.cutemedia.lol",
+      "port": 22939,
+      "uuid": "85d2405d-7433-4536-82e3-d9aaab5330e5",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "se-isp.bovpn.sbs"
+    },
+    {
       "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Buchs%20%7C%20%5BBL%5D",
       "type": "vless",
       "server": "23.166.88.229",
@@ -355,6 +443,50 @@
     {
       "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
       "type": "vless",
+      "server": "134.195.199.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "134.195.199.16"
+    },
+    {
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "134.195.199.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "134.195.199.16"
+    },
+    {
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "134.195.199.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "134.195.199.16"
+    },
+    {
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "134.195.199.16",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "134.195.199.16"
+    },
+    {
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
+      "type": "vless",
       "server": "186.190.215.12",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -377,13 +509,24 @@
     {
       "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "186.190.215.47",
+      "server": "186.190.215.12",
       "port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "tls": false,
       "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "servername": "186.190.215.47"
+      "servername": "186.190.215.12"
+    },
+    {
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "186.190.215.12",
+      "port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": false,
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "servername": "186.190.215.12"
     },
     {
       "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
@@ -430,246 +573,26 @@
       "servername": "208.69.78.217"
     },
     {
-      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Enschede%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "104.171.135.229",
-      "port": 443,
-      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "104.171.135.229"
-    },
-    {
-      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Meppel%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "2.59.183.167",
-      "port": 443,
-      "uuid": "301d514e-4aa0-47b0-ba44-a0cb891cd52f",
+      "server": "208.69.78.217",
+      "port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
       "tls": false,
       "flow": null,
       "network": "tcp",
-      "servername": "2.59.183.167"
+      "servername": "208.69.78.217"
     },
     {
-      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Meppel%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%28Amsterdam%20City%20Centre%29%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "2.59.183.167",
-      "port": 443,
-      "uuid": "301d514e-4aa0-47b0-ba44-a0cb891cd52f",
+      "server": "45.88.176.232",
+      "port": 45126,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
       "tls": false,
       "flow": null,
-      "network": "tcp",
-      "servername": "2.59.183.167"
-    },
-    {
-      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Meppel%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "2.59.183.167",
-      "port": 443,
-      "uuid": "301d514e-4aa0-47b0-ba44-a0cb891cd52f",
-      "tls": false,
-      "flow": null,
-      "network": "tcp",
-      "servername": "2.59.183.167"
-    },
-    {
-      "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Meppel%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "2.59.183.167",
-      "port": 443,
-      "uuid": "301d514e-4aa0-47b0-ba44-a0cb891cd52f",
-      "tls": false,
-      "flow": null,
-      "network": "tcp",
-      "servername": "2.59.183.167"
-    },
-    {
-      "name": "%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "87.228.92.101",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": null,
-      "network": "grpc",
-      "servername": "87.228.92.101"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "177.202.76.30",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "177.202.76.30"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.197",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.197",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.197"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.207",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.207"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.207",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.207"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.207",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.207"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.207",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.207"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.236"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.236"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "/?TELEGRAM--MARAMBASHI--MARAMBASHI"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.236"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.178.236",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.178.236"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.190.223",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.190.223"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "201.58.190.223",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "201.58.190.223"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "lesson1.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson1.schoolpizorbz.xyz"
+      "network": "xhttp",
+      "servername": "45.88.176.232"
     },
     {
       "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
@@ -683,103 +606,48 @@
       "servername": "lesson14.schoolpizorbz.xyz"
     },
     {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "lesson14.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson14.schoolpizorbz.xyz"
+      "server": "104.20.0.89",
+      "port": 2053,
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
     },
     {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "lesson14.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson14.schoolpizorbz.xyz"
+      "server": "104.20.0.89",
+      "port": 2053,
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
     },
     {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "lesson3.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson3.schoolpizorbz.xyz"
+      "server": "104.20.0.89",
+      "port": 2053,
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
     },
     {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D",
       "type": "vless",
-      "server": "lesson3.schoolpizorbz.xyz",
+      "server": "188.114.98.0",
       "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson3.schoolpizorbz.xyz"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "lesson3.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson3.schoolpizorbz.xyz"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "lesson7.schoolpizorbz.xyz",
-      "port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "lesson7.schoolpizorbz.xyz"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "pl-b1.golangwikito.cfd",
-      "port": 443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "pl-b1.golangwikito.cfd"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "pl-b1.golangwikito.cfd",
-      "port": 443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "pl-b1.golangwikito.cfd"
-    },
-    {
-      "name": "%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "pl-b1.golangwikito.cfd",
-      "port": 443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": false,
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "servername": "pl-b1.golangwikito.cfd"
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
     },
     {
       "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
@@ -793,29 +661,7 @@
       "servername": "farsnewsir.pages.dev"
     },
     {
-      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "188.114.98.0",
-      "port": 443,
-      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
-      "tls": true,
-      "flow": null,
-      "network": "xhttp",
-      "servername": "188.114.98.0"
-    },
-    {
-      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D",
-      "type": "vless",
-      "server": "188.114.98.0",
-      "port": 443,
-      "uuid": "e58384f2-76ba-400b-ae0a-8271b4c9c310",
-      "tls": true,
-      "flow": null,
-      "network": "xhttp",
-      "servername": "188.114.98.0"
-    },
-    {
-      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
       "type": "vless",
       "server": "188.114.98.0",
       "port": 443,
@@ -824,6 +670,39 @@
       "flow": null,
       "network": "ws",
       "servername": "farsnewsir.pages.dev"
+    },
+    {
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "188.114.98.0",
+      "port": 443,
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
+    },
+    {
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "188.114.98.0",
+      "port": 443,
+      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+      "tls": true,
+      "flow": null,
+      "network": "ws",
+      "servername": "farsnewsir.pages.dev"
+    },
+    {
+      "name": "%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20%F0%9F%87%AB%F0%9F%87%B7%20%7C%20%5BBL%5D",
+      "type": "vless",
+      "server": "85.208.69.43",
+      "port": 33055,
+      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
+      "tls": false,
+      "flow": null,
+      "network": "xhttp",
+      "servername": "85.208.69.43"
     }
   ]
 }
