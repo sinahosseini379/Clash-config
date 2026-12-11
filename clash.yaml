@@ -5,31 +5,13 @@ mixed-port: 7890
 proxies:
 - name: '%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D'
   type: vless
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: storage-finland.peregrine-sub.net
-- name: '%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D'
-  type: vless
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/
-- name: '%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D'
-  type: vless
-  server: 178.214.125.5
+  server: 84.75.64.214
   port: 443
-  uuid: b97f0812-31dd-4855-9e6d-c27d235e7637
+  uuid: af078185-fbbf-4e79-a493-19242e58417d
   tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: 178.214.125.5
+  flow: null
+  network: grpc
+  servername: 84.75.64.214
 - name: '%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D'
   type: vless
   server: luotopolku.mooo.com
@@ -39,15 +21,15 @@ proxies:
   flow: xtls-rprx-vision
   network: tcp
   servername: luotopolku.mooo.com
-- name: '%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Gravelines%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: kfz.enzonic.dev
-  port: 443
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   flow: null
   network: ws
-  servername: kfz.enzonic.dev
+  servername: site.check-looks.space
 - name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
   server: 104.17.145.145
@@ -114,24 +96,6 @@ proxies:
 - name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
   server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.3.81
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
@@ -167,15 +131,6 @@ proxies:
   servername: site.check-looks.space
 - name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
   server: 162.159.152.118
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
@@ -231,60 +186,6 @@ proxies:
 - name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
   server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  flow: null
-  network: ws
-  servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.64.150.205
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
@@ -311,31 +212,22 @@ proxies:
   servername: site.check-looks.space
 - name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: 188.114.99.137
+  server: 172.67.74.177
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   tls: true
   flow: null
   network: ws
   servername: site.check-looks.space
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: 55661dt.nl26.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: false
+  server: 45.131.4.255
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
   flow: null
-  network: tcp
-  servername: 55661dt.nl26.hopnode.icu
-- name: '%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 31.76.111.65
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: 31.76.111.65
+  network: ws
+  servername: site.check-looks.space
 - name: '%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D'
   type: vless
   server: 8d3887t.nl25.h1clayd.shop
@@ -345,33 +237,6 @@ proxies:
   flow: null
   network: tcp
   servername: 8d3887t.nl25.h1clayd.shop
-- name: '%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D'
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: false
-  flow: null
-  network: tcp
-  servername: 8d3887t.nl25.h1clayd.shop
-- name: '%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D'
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: false
-  flow: null
-  network: tcp
-  servername: 8d3887t.nl25.h1clayd.shop
-- name: '%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D'
-  type: vless
-  server: mirror-poland.peregrine-sub.net
-  port: 25320
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  tls: false
-  flow: xtls-rprx-vision
-  network: raw
-  servername: mirror-poland.peregrine-sub.net
 - name: '%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D'
   type: vless
   server: 619d4dt.pl12.safetunn.shop
@@ -383,6 +248,15 @@ proxies:
   servername: 619d4dt.pl12.safetunn.shop
 - name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D'
   type: vless
+  server: 188.114.99.137
+  port: 443
+  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  tls: true
+  flow: null
+  network: ws
+  servername: oracle.585456.xyz
+- name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D'
+  type: vless
   server: oracle.585456.xyz
   port: 443
   uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
@@ -390,51 +264,42 @@ proxies:
   flow: null
   network: ws
   servername: oracle.585456.xyz
-- name: '%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%28Latgales%20priek%C5%A1pils%C4%93ta%29%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.171.133.50
-  port: 2094
-  uuid: 050bcb87-8f57-405f-bbd0-005b4db35739
+  server: jp-01.xinghang.org
+  port: 443
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
   flow: xtls-rprx-vision
   network: tcp
-  servername: 104.171.133.50
-- name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
+  servername: jp-01.xinghang.org
+- name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: bdc5a0t.lt1.h1clayd.click
+  server: jp-01.xinghang.org
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
-  flow: null
+  flow: xtls-rprx-vision
   network: tcp
-  servername: bdc5a0t.lt1.h1clayd.click
-- name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
+  servername: jp-01.xinghang.org
+- name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: bdc5a0t.lt1.h1clayd.click
+  server: jp-05.xinghang.org
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
-  flow: null
+  flow: xtls-rprx-vision
   network: tcp
-  servername: bdc5a0t.lt1.h1clayd.click
-- name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
+  servername: jp-05.xinghang.org
+- name: '%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: bdc5a0t.lt1.h1clayd.click
+  server: jp-05.xinghang.org
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
-  flow: null
+  flow: xtls-rprx-vision
   network: tcp
-  servername: bdc5a0t.lt1.h1clayd.click
-- name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
-  type: vless
-  server: bdc5a0t.lt1.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: false
-  flow: null
-  network: tcp
-  servername: bdc5a0t.lt1.h1clayd.click
+  servername: jp-05.xinghang.org
 - name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
   type: vless
   server: bdc5a0t.lt1.h1clayd.click
@@ -489,33 +354,42 @@ proxies:
   flow: null
   network: tcp
   servername: bdc5a0t.lt4.h1clayd.click
-- name: '%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20Vilnius%20%7C%20%5BBL%5D'
   type: vless
-  server: 170.168.5.35
+  server: bdc5a0t.lt4.h1clayd.click
   port: 443
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
-  tls: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: false
   flow: null
-  network: ws
-  servername: ru1g.offzaim.online
-- name: '%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D'
+  network: tcp
+  servername: bdc5a0t.lt4.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%2C%20Abuja%20%7C%20%5BBL%5D'
   type: vless
-  server: 135.126.45.19
+  server: b99f90x.es2.hopnode.icu
   port: 443
-  uuid: 4fd63e62-0354-4027-a5d7-dae3e7670e1a
-  tls: true
-  flow: null
-  network: xhttp
-  servername: 135.126.45.19
-- name: '%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D'
-  type: vless
-  server: ru.one-speed-test.site
-  port: 443
-  uuid: 4fd63e62-0354-4027-a5d7-dae3e7670e1a
-  tls: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: false
   flow: null
   network: xhttp
-  servername: ru.one-speed-test.site
+  servername: b99f90x.es2.hopnode.icu
+- name: '%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%2C%20Abuja%20%7C%20%5BBL%5D'
+  type: vless
+  server: da1c91t.es2.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: da1c91t.es2.hopnode.icu
+- name: '%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%2C%20Abuja%20%7C%20%5BBL%5D'
+  type: vless
+  server: ec5a2bg.es2.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  tls: false
+  flow: null
+  network: grpc
+  servername: ec5a2bg.es2.hopnode.icu
 - name: '%F0%9F%87%B7%F0%9F%87%B8%20Serbia%2C%20Belgrade%20%28New%20Belgrade%29%20%7C%20%5BBL%5D'
   type: vless
   server: 188.114.98.0
@@ -525,6 +399,24 @@ proxies:
   flow: null
   network: xhttp
   servername: res-g4wj.sagereef.org
+- name: '%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 72de9536-2e59-4574-beef-212601d11748
+  tls: true
+  flow: null
+  network: ws
+  servername: premium.sahanwickramasinghedev.me
+- name: '%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.40.229
+  port: 2096
+  uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
+  tls: true
+  flow: null
+  network: ws
+  servername: premium.sahanwickramasinghedev.me
 - name: '%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
   server: 170.114.52.2
@@ -534,141 +426,24 @@ proxies:
   flow: null
   network: ws
   servername: matrix.phonicsindia.mobi
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Incheon%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
+  server: kr-01.xinghang.org
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: false
-  flow: null
-  network: tcp
-  servername: 6d0d3ct.se5.h1clayd.shop
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D'
-  type: vless
-  server: 84.75.64.58
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: false
-  flow: null
-  network: tcp
-  servername: 84.75.64.58
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D'
-  type: vless
-  server: 0ec80ag.se-p1.hopnode.icu
-  port: 443
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  tls: false
-  flow: null
-  network: grpc
-  servername: 0ec80ag.se-p1.hopnode.icu
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D'
-  type: vless
-  server: aa4de5t.se-p1.hopnode.icu
-  port: 443
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
   flow: xtls-rprx-vision
   network: tcp
-  servername: aa4de5t.se-p1.hopnode.icu
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D'
+  servername: kr-01.xinghang.org
+- name: '%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Incheon%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
-  server: aa4de5t.se-p1.hopnode.icu
+  server: kr-01.xinghang.org
   port: 443
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
   tls: false
   flow: xtls-rprx-vision
   network: tcp
-  servername: aa4de5t.se-p1.hopnode.icu
-- name: '%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D'
-  type: vless
-  server: f0ec5ex.se-p1.hopnode.icu
-  port: 443
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  tls: false
-  flow: null
-  network: xhttp
-  servername: f0ec5ex.se-p1.hopnode.icu
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.171.133.50
-  port: 2091
-  uuid: 050bcb87-8f57-405f-bbd0-005b4db35739
-  tls: false
-  flow: null
-  network: grpc
-  servername: 104.171.133.50
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: db66aft.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: tcp
-  servername: db66aft.ch1.h1clayd.click
+  servername: kr-01.xinghang.org
 - name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
   type: vless
   server: e3b2d8x.ch1.h1clayd.click
@@ -687,33 +462,69 @@ proxies:
   flow: null
   network: xhttp
   servername: e3b2d8x.ch1.h1clayd.click
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: fcbda2g.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: grpc
-  servername: fcbda2g.ch1.h1clayd.click
-- name: '%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2C%20Zurich%20%7C%20%5BBL%5D'
-  type: vless
-  server: fcbda2g.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: false
-  flow: null
-  network: grpc
-  servername: fcbda2g.ch1.h1clayd.click
 - name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
   type: vless
-  server: 91fa65g.de-p1.hopnode.icu
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: false
   flow: null
-  network: grpc
-  servername: 91fa65g.de-p1.hopnode.icu
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: tcp
+  servername: 76574ct.nl8.h1clayd.click
 - name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
   type: vless
   server: e60833x.nl7.h1clayd.click
@@ -723,24 +534,42 @@ proxies:
   flow: null
   network: xhttp
   servername: e60833x.nl7.h1clayd.click
-- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
   type: vless
-  server: swi-mws.msemse.ru
+  server: e60833x.nl7.h1clayd.click
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: swi-mws.msemse.ru
-- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
-  type: vless
-  server: 3.169.84.61
-  port: 443
-  uuid: e23dc6f2-6042-4e52-ad4d-0ee11fc92dec
-  tls: true
   flow: null
   network: xhttp
-  servername: d12e8whhdr6uuh.cloudfront.net
+  servername: e60833x.nl7.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: fc82dfx.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: xhttp
+  servername: fc82dfx.nl8.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: fc82dfx.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: xhttp
+  servername: fc82dfx.nl8.h1clayd.click
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D'
+  type: vless
+  server: fc82dfx.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: false
+  flow: null
+  network: xhttp
+  servername: fc82dfx.nl8.h1clayd.click
 - name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
   type: vless
   server: 3.169.84.61
@@ -777,15 +606,15 @@ proxies:
   flow: null
   network: xhttp
   servername: 3.169.84.61
-- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Groningen%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%5BBL%5D'
   type: vless
-  server: status.kwaratskhelia.top
-  port: 4443
-  uuid: 106a7dd1-8701-4016-82fb-eb75226390ff
-  tls: false
+  server: nl-next.mediastvor.cc
+  port: 443
+  uuid: 0d992386-68a6-42e3-a633-d2cfd3b48a4c
+  tls: true
   flow: null
-  network: xhttp
-  servername: status.kwaratskhelia.top
+  network: grpc
+  servername: nl-next.mediastvor.cc
 - name: '%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D'
   type: vless
   server: b2f3fet.tr2.safetunn.shop
@@ -795,6 +624,60 @@ proxies:
   flow: null
   network: tcp
   servername: b2f3fet.tr2.safetunn.shop
+- name: '%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D'
+  type: vless
+  server: b2f3fet.tr2.safetunn.shop
+  port: 443
+  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
+  tls: false
+  flow: null
+  network: raw
+  servername: b2f3fet.tr2.safetunn.shop
+- name: '%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
+  type: vless
+  server: 82.148.238.229
+  port: 8444
+  uuid: 559d806f-8143-441f-b785-ae61898ce88b
+  tls: true
+  flow: null
+  network: xhttp
+  servername: nl-99-evtc.new-wave-split.site
+- name: '%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D'
+  type: vless
+  server: harbor39.gazette.help
+  port: 443
+  uuid: 6dc6df7c-6c06-43df-aa11-ec3e9750ac8b
+  tls: true
+  flow: null
+  network: ws
+  servername: harbor39.gazette.help
+- name: '%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D'
+  type: vless
+  server: harbor39.gazette.help
+  port: 443
+  uuid: 6dc6df7c-6c06-43df-aa11-ec3e9750ac8b
+  tls: true
+  flow: null
+  network: ws
+  servername: harbor39.gazette.help
+- name: '%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D'
+  type: vless
+  server: harbor39.gazette.help
+  port: 443
+  uuid: 6dc6df7c-6c06-43df-aa11-ec3e9750ac8b
+  tls: true
+  flow: null
+  network: ws
+  servername: harbor39.gazette.help
+- name: '%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D'
+  type: vless
+  server: harbor39.gazette.help
+  port: 443
+  uuid: 6dc6df7c-6c06-43df-aa11-ec3e9750ac8b
+  tls: true
+  flow: null
+  network: ws
+  servername: harbor39.gazette.help
 - name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Cleveland%20%7C%20%5BBL%5D'
   type: vless
   server: 6eceedt.tr2.safetunn.shop
@@ -804,51 +687,15 @@ proxies:
   flow: xtls-rprx-vision
   network: tcp
   servername: 6eceedt.tr2.safetunn.shop
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Dallas%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Greenwood%20Village%20%7C%20%5BBL%5D'
   type: vless
-  server: 8cc3e3t.us12.safetunn.shop
+  server: ab9f61x.de27.hopnode.icu
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: 8cc3e3t.us12.safetunn.shop
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Dallas%20%7C%20%5BBL%5D'
-  type: vless
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: false
   flow: null
-  network: grpc
-  servername: a67a39g.us12.safetunn.shop
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Dallas%20%7C%20%5BBL%5D'
-  type: vless
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: false
-  flow: null
-  network: grpc
-  servername: a67a39g.us12.safetunn.shop
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Dallas%20%7C%20%5BBL%5D'
-  type: vless
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: false
-  flow: null
-  network: grpc
-  servername: a67a39g.us12.safetunn.shop
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Dallas%20%7C%20%5BBL%5D'
-  type: vless
-  server: a67a39g.us12.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: false
-  flow: null
-  network: grpc
-  servername: a67a39g.us12.safetunn.shop
+  network: xhttp
+  servername: ab9f61x.de27.hopnode.icu
 - name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D'
   type: vless
   server: qqg.bsbb.cc
@@ -860,40 +707,76 @@ proxies:
   servername: qqg.bsbb.cc
 - name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D'
   type: vless
-  server: rab.bsbb.cc
+  server: qqg.bsbb.cc
   port: 443
   uuid: afa0b6da-c2a7-4938-8de4-671f16fed06e
   tls: true
   flow: null
   network: ws
-  servername: rab.bsbb.cc
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D'
+  servername: qqg.bsbb.cc
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
   type: vless
-  server: 141.193.213.20
-  port: 2087
-  uuid: 7111611f-5e1e-42ff-85f3-80ce5ba711d0
+  server: ledger79.illustrates.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
   tls: true
   flow: null
   network: ws
-  servername: vortexusa.vpnxhub.com
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
   type: vless
-  server: 71b840t.de7.h1clayd.click
+  server: ledger79.illustrates.help
   port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: false
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  tls: true
   flow: null
-  network: tcp
-  servername: 71b840t.de7.h1clayd.click
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  network: ws
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
   type: vless
-  server: 71b840t.de7.h1clayd.click
+  server: ledger79.illustrates.help
   port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: false
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  tls: true
   flow: null
+  network: ws
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
+  type: vless
+  server: ledger79.illustrates.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  tls: true
+  flow: null
+  network: ws
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
+  type: vless
+  server: ledger79.illustrates.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  tls: true
+  flow: null
+  network: ws
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D'
+  type: vless
+  server: ledger79.illustrates.help
+  port: 443
+  uuid: 3e58f3a5-aac5-44a9-8187-ef13de47d5e7
+  tls: true
+  flow: null
+  network: ws
+  servername: ledger79.illustrates.help
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Newark%20%28Central%20Business%20District%29%20%7C%20%5BBL%5D'
+  type: vless
+  server: 48.102.143.203
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  tls: false
+  flow: xtls-rprx-vision
   network: tcp
-  servername: 71b840t.de7.h1clayd.click
+  servername: 48.102.143.203
 - name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
   type: vless
   server: 4935e4t.de25.h1clayd.click
@@ -921,111 +804,129 @@ proxies:
   flow: xtls-rprx-vision
   network: tcp
   servername: 4935e4t.de25.h1clayd.click
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
   type: vless
-  server: r9.w-5.de5.net
+  server: 4935e4t.de25.h1clayd.click
   port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  tls: true
-  flow: null
-  network: xhttp
-  servername: r9.w-5.de5.net
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.21.28.121
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  flow: null
-  network: httpupgrade
-  servername: 104.21.28.121
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.146.30
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  flow: null
-  network: httpupgrade
-  servername: 172.67.146.30
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.146.30
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  flow: null
-  network: httpupgrade
-  servername: 172.67.146.30
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
-  type: vless
-  server: 3.66-02.kdns.fr
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  flow: null
-  network: httpupgrade
-  servername: 3.66-02.kdns.fr
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
-  type: vless
-  server: qqqqqqq.33-02.kdns.fr
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  tls: true
-  flow: null
-  network: httpupgrade
-  servername: qqqqqqq.33-02.kdns.fr
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Teterboro%20%7C%20%5BBL%5D'
-  type: vless
-  server: portal-usa.peregrine-sub.net
-  port: 25037
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   tls: false
   flow: xtls-rprx-vision
   network: tcp
-  servername: portal-usa.peregrine-sub.net
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Teterboro%20%7C%20%5BBL%5D'
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
   type: vless
-  server: portal-usa.peregrine-sub.net
-  port: 25037
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
+  type: vless
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   tls: false
   flow: xtls-rprx-vision
   network: raw
-  servername: portal-usa.peregrine-sub.net
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Teterboro%20%7C%20%5BBL%5D'
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D'
   type: vless
-  server: portal-usa.peregrine-sub.net
-  port: 25037
+  server: 4935e4t.de25.h1clayd.click
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  tls: false
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 4935e4t.de25.h1clayd.click
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
+  type: vless
+  server: b005aet.us14.hopnode.icu
+  port: 443
+  uuid: 621328f0-84f2-4500-9f63-6c80547476ba
+  tls: false
+  flow: null
+  network: tcp
+  servername: b005aet.us14.hopnode.icu
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
+  type: vless
+  server: b005aet.us9.hopnode.icu
+  port: 443
+  uuid: 621328f0-84f2-4500-9f63-6c80547476ba
+  tls: false
+  flow: null
+  network: raw
+  servername: b005aet.us9.hopnode.icu
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D'
+  type: vless
+  server: 6.02o.ccwu.cc
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  tls: true
+  flow: null
+  network: xhttp
+  servername: 6.02o.ccwu.cc
+- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Washington%20D.C.%20%7C%20%5BBL%5D'
+  type: vless
+  server: bd09cbr.nl10.hopnode.icu
+  port: 25360
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   tls: false
   flow: xtls-rprx-vision
   network: tcp
-  servername: portal-usa.peregrine-sub.net
-- name: '%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Washington%20D.C.%20%7C%20%5BBL%5D'
+  servername: bd09cbr.nl10.hopnode.icu
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D'
   type: vless
-  server: 4e5a25x.nl12.hopnode.icu
+  server: 172.67.198.99
   port: 443
-  uuid: 19966bd7-d1a3-4d3f-927c-a2ffa701e948
-  tls: false
-  flow: null
-  network: xhttp
-  servername: 4e5a25x.nl12.hopnode.icu
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%B6%20%7C%20%5BBL%5D'
-  type: vless
-  server: 31.77.8.97
-  port: 443
-  uuid: c7790e5a-dbc3-4b05-8d4b-7745aef4c067
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
   tls: true
   flow: null
   network: ws
-  servername: xy1011.sf001.de5.net
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B5%F0%9F%87%B1%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
+  servername: crazy.nursatkurylys.kz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%AE%F0%9F%87%B3%20%7C%20%5BBL%5D'
   type: vless
-  server: pl03.stillgrid.net
-  port: 44444
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-  tls: false
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: pl03.stillgrid.net
+  server: 45.89.105.64
+  port: 8444
+  uuid: 559d806f-8143-441f-b785-ae61898ce88b
+  tls: true
+  flow: null
+  network: xhttp
+  servername: at-101-ys3i.new-wave-split.site
