@@ -5,24 +5,6 @@ mixed-port: 7890
 proxies:
 - name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.66.44.133
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  flow: null
-  network: ws
-  servername: web-tomcat.pages.dev
-- name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.66.44.133
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  flow: null
-  network: ws
-  servername: web-tomcat.pages.dev
-- name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
-  type: vless
   server: web-tomcat.pages.dev
   port: 443
   uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
@@ -30,42 +12,33 @@ proxies:
   flow: null
   network: ws
   servername: web-tomcat.pages.dev
-- name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%B8%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  server: 172.66.44.211
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
   tls: true
   flow: null
   network: ws
-  servername: web-tomcat.pages.dev
-- name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
-  type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  flow: null
-  network: ws
-  servername: web-tomcat.pages.dev
-- name: '%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D'
-  type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  flow: null
-  network: ws
-  servername: web-tomcat.pages.dev
+  servername: wk1.f1w.de5.net
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 45.135.235.255
+  server: 154.197.64.252
   port: 443
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
   tls: true
   flow: null
   network: ws
-  servername: worker3.fivon81984.workers.dev
+  servername: worker3.harijo3330.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.64.80.1
+  port: 2083
+  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
+  tls: true
+  flow: null
+  network: ws
+  servername: fans.liverpool.qzz.io
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 8.6.112.0
@@ -77,142 +50,106 @@ proxies:
   servername: worker3.gogimi1942.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.155.209
-  port: 8443
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  tls: true
-  flow: null
-  network: ws
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.66.44.124
-  port: 2096
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  tls: true
-  flow: null
-  network: ws
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 188.114.97.6
+  server: 8.6.112.0
   port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
   tls: true
   flow: null
   network: ws
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5BBL%5D'
+  servername: worker3.kawad96201.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.21.93.170
+  port: 443
+  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
+  tls: true
+  flow: null
+  network: ws
+  servername: worker3.jegakey970.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.17.47.58
+  port: 2083
+  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
+  tls: true
+  flow: null
+  network: ws
+  servername: worker3.hemip3575.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.20.62.55
+  port: 8443
+  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
+  tls: true
+  flow: null
+  network: ws
+  servername: worker3.hemip3575.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.21.93.170
+  port: 443
+  uuid: 5c9e3f77-5bde-4732-af3c-6a5d3ecee37a
+  tls: true
+  flow: null
+  network: ws
+  servername: worker3.wewotes286.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 154.197.64.252
   port: 443
-  uuid: 39131eb6-88da-481d-8a38-bae3ecbbda7e
+  uuid: be5fa620-fe55-4e34-87fb-c6b50c0b90c9
   tls: true
   flow: null
   network: ws
-  servername: worker3.keribe1542.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%AA%20%7C%20%5BBL%5D'
+  servername: worker3.fosexej7666.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 141.101.90.101
+  server: 172.66.44.211
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  flow: null
+  network: ws
+  servername: wk1.f1w.de5.net
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AA%F0%9F%87%B8%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.47.45
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  flow: null
+  network: ws
+  servername: wk1.f1w.de5.net
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: kclx.eu.org
   port: 443
-  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
+  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
   tls: true
   flow: null
   network: ws
-  servername: worker3.notoj58234.workers.dev
+  servername: kclx.eu.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 45.135.235.255
+  server: kclx.eu.org
   port: 443
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+  uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
   tls: true
   flow: null
   network: ws
-  servername: worker3.fivon81984.workers.dev
+  servername: kclx.eu.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 45.135.235.255
+  server: 104.16.1.245
   port: 443
-  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+  uuid: 0b99b2cb-feb2-4e04-8d19-c3dd63aa2421
   tls: true
   flow: null
   network: ws
-  servername: worker3.fivon81984.workers.dev
+  servername: subgift-cst.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 14f7f5f0.mrbl69black.pages.dev
-  port: 443
-  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
-  tls: true
-  flow: null
-  network: ws
-  servername: 14f7f5f0.mrbl69black.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.66.47.178
-  port: 443
-  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
-  tls: true
-  flow: null
-  network: ws
-  servername: 14f7f5F0.MRBL69bLaCk.PagEs.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.160.163
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: jghj-4yv.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.18.39.135
-  port: 2096
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: iok990.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.18.40.114
-  port: 2096
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: iok990.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.18.41.157
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: jghj-4yv.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.138.110
-  port: 2087
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: iok990.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.138.110
-  port: 2087
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  flow: null
-  network: ws
-  servername: iok990.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.138.144
+  server: 104.17.48.29
   port: 8443
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
@@ -221,8 +158,8 @@ proxies:
   servername: iok990.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 162.159.152.114
-  port: 8443
+  server: 104.19.59.172
+  port: 2087
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
@@ -230,40 +167,58 @@ proxies:
   servername: iok990.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 162.159.158.179
-  port: 443
+  server: 104.20.30.241
+  port: 2083
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: iok990.pages.dev
+  servername: hhh-73a.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 162.159.236.234
+  server: 172.64.229.156
   port: 2053
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: jghj-4yv.pages.dev
+  servername: dfdgxdf.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: wangcai.cf.877774.xyz
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  server: 172.64.229.156
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: ex3r.qzz.io
+  servername: dfdgxdf.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: wangcai.cf.877774.xyz
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  server: 172.67.163.124
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: ex3r.qzz.io
+  servername: iok990.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 8.35.211.214
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  flow: null
+  network: ws
+  servername: dfdgxdf.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 8.35.211.42
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  flow: null
+  network: ws
+  servername: dfdgxdf.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.18.12.229
@@ -275,58 +230,31 @@ proxies:
   servername: ydyg0908.mynameiszt.eu.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.16.219.230
+  server: 104.18.13.229
   port: 8443
-  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
   tls: true
   flow: null
   network: ws
-  servername: worker3.harijo3330.workers.dev
+  servername: ydyg0908.mynameiszt.eu.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: tn1r.eu.cc
-  port: 443
-  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
+  server: 104.18.13.229
+  port: 8443
+  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
   tls: true
   flow: null
   network: ws
-  servername: tn1r.eu.cc
+  servername: ydyg0908.mynameiszt.eu.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.67.67.118
+  server: 172.67.67.182
   port: 2083
   uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
   tls: true
   flow: null
   network: ws
   servername: kv.074167.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.76.205
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  tls: true
-  flow: null
-  network: ws
-  servername: kv.074167.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.78.150
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  tls: true
-  flow: null
-  network: ws
-  servername: kv.074167.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.148.111
-  port: 2053
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  tls: true
-  flow: null
-  network: ws
-  servername: vpn-1fj.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 8.35.211.188
@@ -347,42 +275,6 @@ proxies:
   servername: fans.liverpool.qzz.io
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 188.114.96.3
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  tls: true
-  flow: null
-  network: ws
-  servername: nuclear.us.kg
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: nuclear.us.kg
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  tls: true
-  flow: null
-  network: ws
-  servername: nuclear.us.kg
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  tls: true
-  flow: null
-  network: ws
-  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.18.47.140
-  port: 2096
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-  tls: true
-  flow: null
-  network: ws
-  servername: rainfall0705.cc.cd
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
   server: 104.25.0.1
   port: 2096
   uuid: 341832cc-ba98-425b-8225-b3db621a0da3
@@ -401,17 +293,62 @@ proxies:
   servername: 9t94roac1ew8n93sdrq.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: www.buydomains.com
+  server: 8.6.112.4
   port: 443
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
   tls: true
   flow: null
   network: ws
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  servername: 9t94roac1ew8n93sdrq.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 188.114.97.3
-  port: 2096
+  server: 104.21.9.150
+  port: 443
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  tls: true
+  flow: null
+  network: ws
+  servername: kozel.cc.cd
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  tls: true
+  flow: null
+  network: ws
+  servername: k9-85j.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.154.42
+  port: 2083
+  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+  tls: true
+  flow: null
+  network: ws
+  servername: shshjsidi.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.251.135
+  port: 8443
+  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+  tls: true
+  flow: null
+  network: ws
+  servername: shshjsidi.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: proxy-34l.pages.dev
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  tls: true
+  flow: null
+  network: ws
+  servername: proxy-34l.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 188.114.97.6
+  port: 2053
   uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
   tls: true
   flow: null
@@ -428,6 +365,15 @@ proxies:
   servername: levikoconfig.levikogjgfdd.ir
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
+  server: 104.21.73.135
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  tls: true
+  flow: null
+  network: ws
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
   server: aslanbilit.ir
   port: 443
   uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
@@ -437,53 +383,62 @@ proxies:
   servername: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.16.205.65
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  server: aslanbilit.ir
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   tls: true
   flow: null
   network: ws
-  servername: ahmad99hoseini.pages.dev
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.16.205.65
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  server: 188.114.98.0
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-c67e6a7b76e9
   tls: true
   flow: null
   network: ws
-  servername: ahmad99hoseini.pages.dev
+  servername: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.17.130.17
+  server: 104.26.2.138
+  port: 443
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
+  tls: true
+  flow: null
+  network: ws
+  servername: vltj.qzz.io
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.16.144.104
   port: 2096
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: alphefedo7865.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.140.88
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  flow: null
-  network: ws
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  servername: ahmad99hoseini.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.17.145.145
-  port: 2053
+  port: 443
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: pilot4f8f.pages.dev
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.17.145.43
+  server: 104.17.153.207
   port: 2096
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  flow: null
+  network: ws
+  servername: ahmad99hoseini.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.17.155.135
+  port: 8443
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
@@ -491,13 +446,31 @@ proxies:
   servername: alphefedo7865.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.18.42.53
-  port: 2083
+  server: 104.17.156.160
+  port: 2096
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: alireza48596.pages.dev
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.39.63
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  flow: null
+  network: ws
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.39.63
+  port: 8443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  flow: null
+  network: ws
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.18.47.161
@@ -509,13 +482,13 @@ proxies:
   servername: ahmad99hoseini.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.19.58.106
-  port: 2083
+  server: 104.20.30.179
+  port: 2096
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: pilot4f8f.pages.dev
+  servername: ahmad99hoseini.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.26.14.111
@@ -524,7 +497,7 @@ proxies:
   tls: true
   flow: null
   network: ws
-  servername: pilot4f8f.pages.dev
+  servername: alphefedo7865.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.26.6.109
@@ -536,31 +509,13 @@ proxies:
   servername: pilot4f8f.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.26.6.109
+  server: 104.27.120.122
   port: 2053
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: pilot4f8f.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.152.58
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  flow: null
-  network: ws
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.152.58
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  flow: null
-  network: ws
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 172.64.159.105
@@ -581,16 +536,7 @@ proxies:
   servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.66.3.218
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  flow: null
-  network: ws
-  servername: pilot4f8f.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.67.89
+  server: 172.66.0.118
   port: 2087
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
@@ -600,7 +546,7 @@ proxies:
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 172.67.67.89
-  port: 2096
+  port: 2053
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
@@ -608,17 +554,26 @@ proxies:
   servername: alphefedo7865.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.19.47.188
-  port: 8443
-  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  server: 172.67.74.177
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   tls: true
   flow: null
   network: ws
-  servername: go.iranfree.de5.net
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.19.57.218
-  port: 2053
+  server: 188.114.98.0
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  flow: null
+  network: ws
+  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.16.186.130
+  port: 2083
   uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
   tls: true
   flow: null
@@ -635,8 +590,8 @@ proxies:
   servername: go.iranfree.de5.net
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 8.35.211.36
-  port: 2087
+  server: 8.35.211.185
+  port: 443
   uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
   tls: true
   flow: null
@@ -644,8 +599,8 @@ proxies:
   servername: go.iranfree.de5.net
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 8.35.211.87
-  port: 2096
+  server: 8.35.211.43
+  port: 2053
   uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
   tls: true
   flow: null
@@ -653,13 +608,22 @@ proxies:
   servername: go.iranfree.de5.net
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.17.145.43
+  server: 188.114.96.3
+  port: 443
+  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
+  tls: true
+  flow: null
+  network: ws
+  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.17.22.231
   port: 443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   tls: true
   flow: null
   network: ws
-  servername: v1n4.11676767.xyz
+  servername: v1n3.11676767.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 162.159.130.234
@@ -672,15 +636,33 @@ proxies:
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 162.159.130.234
-  port: 2083
+  port: 443
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   tls: true
   flow: null
   network: ws
-  servername: vp25.1145678.xyz
+  servername: vp19.1145678.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 162.159.130.234
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  flow: null
+  network: ws
+  servername: vp17.1145678.xyz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.0.118
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  flow: null
+  network: ws
+  servername: v1n3.11676767.xyz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: saas.sin.fan
   port: 2087
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   tls: true
@@ -689,76 +671,13 @@ proxies:
   servername: vp3.1145678.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 162.159.135.234
-  port: 2083
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp25.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.135.234
-  port: 2083
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp25.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 162.159.135.234
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp17.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 188.114.99.137
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp17.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
   server: saas.sin.fan
-  port: 2053
+  port: 2087
   uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   tls: true
   flow: null
   network: ws
   servername: vp4.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: saas.sin.fan
-  port: 2083
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp25.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: saas.sin.fan
-  port: 2087
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp3.1145678.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: saas.sin.fan
-  port: 2087
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  flow: null
-  network: ws
-  servername: vp3.1145678.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: saas.sin.fan
@@ -776,7 +695,7 @@ proxies:
   tls: true
   flow: null
   network: ws
-  servername: v2n1.11676767.xyz
+  servername: vp22.1145678.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: saas.sin.fan
@@ -785,61 +704,70 @@ proxies:
   tls: true
   flow: null
   network: ws
-  servername: v1n6.11676767.xyz
+  servername: vp18.1145678.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.145.94
+  server: saas.sin.fan
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  flow: null
+  network: ws
+  servername: vp17.1145678.xyz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: saas.sin.fan
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  flow: null
+  network: ws
+  servername: vp17.1145678.xyz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: saas.sin.fan
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  tls: true
+  flow: null
+  network: ws
+  servername: vp17.1145678.xyz
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.34.16
   port: 443
   uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   tls: true
   flow: null
   network: ws
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.150.248
+  server: 104.18.34.16
   port: 443
   uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   tls: true
   flow: null
   network: ws
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.150.248
+  server: 104.18.37.10
   port: 443
   uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   tls: true
   flow: null
   network: ws
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.150.248
+  server: 172.64.147.154
   port: 443
   uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   tls: true
   flow: null
   network: ws
-  servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.27.38.85
-  port: 2083
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  tls: true
-  flow: null
-  network: ws
-  servername: 789156.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.133.103
-  port: 443
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  tls: true
-  flow: null
-  network: ws
-  servername: 789156.xyz
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 154.197.64.252
@@ -851,16 +779,7 @@ proxies:
   servername: worker3.haleya4394.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: 6b9abde8-3909-4705-9408-a445af4143cc
-  tls: true
-  flow: null
-  network: ws
-  servername: worker3.haleya4394.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.20.6.134
+  server: 104.16.149.244
   port: 8443
   uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
   tls: true
@@ -869,7 +788,16 @@ proxies:
   servername: dry-snow-82af.xncncnxnnsnz.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 188.114.96.6
+  server: 104.26.12.54
+  port: 8443
+  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+  tls: true
+  flow: null
+  network: ws
+  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.64.154.211
   port: 8443
   uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
   tls: true
@@ -887,6 +815,15 @@ proxies:
   servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
+  server: www.getlucky.com
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  tls: true
+  flow: null
+  network: ws
+  servername: vp60.cc.cd
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
   server: www.speedtest.net
   port: 443
   uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
@@ -896,7 +833,7 @@ proxies:
   servername: wallweb5.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.64.144.240
+  server: 188.114.97.6
   port: 443
   uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
   tls: true
@@ -905,7 +842,7 @@ proxies:
   servername: pmpmppm.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.17.133.209
+  server: 104.19.45.16
   port: 2096
   uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
   tls: true
@@ -914,25 +851,7 @@ proxies:
   servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.17.145.43
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  tls: true
-  flow: null
-  network: ws
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.26.14.111
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  tls: true
-  flow: null
-  network: ws
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.18.40.171
+  server: epam.com
   port: 443
   uuid: 8895be79-9817-4011-b81a-14a35a3d328e
   tls: true
@@ -941,94 +860,121 @@ proxies:
   servername: wallweb-boi.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 162.159.152.4
+  port: 443
+  uuid: 8d42d29a-ed53-4684-a9ff-6b33826149de
   tls: true
   flow: null
   network: ws
-  servername: cffq.pages.dev
+  servername: aio.eth0.dpdns.org
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 104.21.93.170
+  port: 2087
+  uuid: 9f3d27a0-df9a-468d-9889-5dcdcccea6f3
   tls: true
   flow: null
   network: ws
-  servername: cffq.pages.dev
+  servername: worker3.daticah6555.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.24.31.89
+  server: 104.18.1.1
+  port: 2083
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  tls: true
+  flow: null
+  network: ws
+  servername: vlsovip.1d.mom
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.35.86
+  port: 2083
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  tls: true
+  flow: null
+  network: ws
+  servername: vlsovip.1d.mom
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.74.90
+  port: 443
+  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
+  tls: true
+  flow: null
+  network: ws
+  servername: cvhpyn.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.74.90
+  port: 443
+  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
+  tls: true
+  flow: null
+  network: ws
+  servername: cvhpyn.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.24.30.89
   port: 443
   uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
   tls: true
   flow: null
   network: ws
-  servername: rayan-007.nastaran.dpdns.org
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: mybb.com
+  server: 104.18.79.242
   port: 443
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
   tls: true
   flow: null
   network: ws
-  servername: rayan-007.nastaran.dpdns.org
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: epam.com
+  server: 104.17.139.12
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  tls: true
+  flow: null
+  network: ws
+  servername: edge.yzkvm.top
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.17.155.178
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  tls: true
+  flow: null
+  network: ws
+  servername: edge.yzkvm.top
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.67.89
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  tls: true
+  flow: null
+  network: ws
+  servername: edge.yzkvm.top
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 188.114.97.6
   port: 443
-  uuid: af51de90-852d-4eb6-a0c3-9ecca170385e
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
   tls: true
   flow: null
   network: ws
-  servername: wallweb-av6.pages.dev
+  servername: edge.yzkvm.top
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: help1.digikala-aparat-zula.com
+  server: 162.159.198.1
   port: 443
-  uuid: af51de90-852d-4eb6-a0c3-9ecca170385e
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   tls: true
   flow: null
   network: ws
-  servername: wallweb-av6.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 190.93.245.187
-  port: 8443
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-  tls: true
-  flow: null
-  network: ws
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 190.93.245.187
-  port: 8443
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-  tls: true
-  flow: null
-  network: ws
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.21.57.86
-  port: 443
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  tls: true
-  flow: null
-  network: ws
-  servername: flow-turbo-727.deloy10120.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: a2c.ir
-  port: 443
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  tls: true
-  flow: null
-  network: ws
-  servername: flow-turbo-727.deloy10120.workers.dev
+  servername: v6-95o.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: www.shopify.com
@@ -1037,109 +983,82 @@ proxies:
   tls: true
   flow: null
   network: ws
-  servername: v6-95o.pages.dev
+  servername: v2-eh2.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 162.159.153.184
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  tls: true
-  flow: null
-  network: ws
-  servername: vless2-8vx.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 27.50.48.6
-  port: 443
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  tls: true
-  flow: null
-  network: ws
-  servername: vless2-8vx.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 188.114.97.3
+  server: www.visa.com
   port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   tls: true
   flow: null
   network: ws
-  servername: newwk1.f1w.de5.net
+  servername: v4-77j.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.24.225.89
+  server: 188.114.98.5
   port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
   tls: true
   flow: null
   network: ws
-  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.26.0.1
+  server: 27.50.48.13
   port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
   tls: true
   flow: null
   network: ws
-  servername: ezaccess-project-f62c30.pages.dev
+  servername: vless2-8vx.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.18.25.135
+  server: 104.21.54.6
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
   tls: true
   flow: null
   network: ws
-  servername: wallweb-4ez.pages.dev
+  servername: xtdp.akaram-5624-cba.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.21.84.167
+  server: 172.66.170.172
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
   tls: true
   flow: null
   network: ws
-  servername: wallweb-4ez.pages.dev
+  servername: e33xr.qzz.io
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.67.74.173
+  server: 172.66.170.172
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
   tls: true
   flow: null
   network: ws
-  servername: wallweb-4ez.pages.dev
+  servername: e33xr.qzz.io
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: cambridge.org
+  server: 104.18.40.171
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
   tls: true
   flow: null
   network: ws
-  servername: wallweb-4ez.pages.dev
+  servername: wallweb-4r0.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: medium.com
+  server: epam.com
   port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
   tls: true
   flow: null
   network: ws
-  servername: wallweb-4ez.pages.dev
+  servername: wallweb-4r0.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: patreon.com
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  tls: true
-  flow: null
-  network: ws
-  servername: wallweb-4ez.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 188.114.99.0
+  server: www.speedtest.net
   port: 443
   uuid: ec23f217-23a1-4f62-b98d-ba56070de89c
   tls: true
@@ -1148,7 +1067,70 @@ proxies:
   servername: wallweb4.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: sy.hhhhh.eu.org
+  server: 104.17.51.55
+  port: 8443
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.19.17.55
+  port: 2096
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 162.159.158.100
+  port: 443
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.64.229.245
+  port: 2053
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.64.229.245
+  port: 2053
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.67.251.78
+  port: 2096
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 8.39.125.162
+  port: 2053
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  flow: null
+  network: ws
+  servername: 1-5l3.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.89.52
   port: 443
   uuid: f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc
   tls: true
@@ -1166,40 +1148,13 @@ proxies:
   servername: ssj-wkg.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
-  server: 5.175.141.15
+  server: 104.17.3.81
   port: 443
-  uuid: f863bc2a-daf7-4c9c-8070-b780ddbaddcb
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
   tls: true
   flow: null
   network: ws
-  servername: worker2.peramip455.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: cdn.664667.xyz
-  port: 443
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
-  tls: true
-  flow: null
-  network: ws
-  servername: baoke.664667.xyz
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.177.160
-  port: 8443
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  tls: true
-  flow: null
-  network: ws
-  servername: edge-fef90023.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.17.177.160
-  port: 8443
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  tls: true
-  flow: null
-  network: ws
-  servername: edge-fef90023.pages.dev
+  servername: nautica-cff.kloningstrife002.workers.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
   type: vless
   server: 104.17.18.23
@@ -1218,75 +1173,120 @@ proxies:
   flow: null
   network: ws
   servername: edge-fef90023.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 104.19.52.70
-  port: 8443
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  tls: true
-  flow: null
-  network: ws
-  servername: edge-fef90023.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
-  type: vless
-  server: 172.67.76.230
-  port: 2083
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  tls: true
-  flow: null
-  network: ws
-  servername: edge-fef90023.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5BBL%5D'
   type: vless
-  server: saas.sin.fan
-  port: 443
-  uuid: 649781be-b5c8-431d-ba29-b535542d102c
+  server: 172.67.130.187
+  port: 2083
+  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
   tls: true
   flow: null
   network: ws
-  servername: 8a4cf836.ys1.ccwu.cc
+  servername: fans.liverpool.qzz.io
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.18.39.50
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  flow: null
+  network: ws
+  servername: hhh-73a.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D'
+  type: vless
+  server: 104.16.244.34
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  tls: true
+  flow: null
+  network: ws
+  servername: cffq.pages.dev
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D'
   type: vless
-  server: 172.67.221.2
+  server: god.god-3490e3.workers.dev
   port: 443
   uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
   tls: true
   flow: null
   network: ws
   servername: god.god-3490e3.workers.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%5BBL%5D'
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.21.70.21
+  server: 104.21.13.229
   port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
   tls: true
   flow: null
   network: ws
-  servername: nautica-cff.kloningstrife002.workers.dev
+  servername: 789156.xyz
 - name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.18.41.157
-  port: 443
+  server: 104.26.5.157
+  port: 2083
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  tls: true
+  flow: null
+  network: ws
+  servername: c7dabe95.proxy-978.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AE%F0%9F%87%B6%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.217.17
+  port: 2096
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  tls: true
+  flow: null
+  network: ws
+  servername: edge.yzkvm.top
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.214.122
+  port: 2087
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: jghj-4yv.pages.dev
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
+  servername: dfdgxdf.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D'
   type: vless
-  server: 104.18.12.229
-  port: 8443
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+  server: 162.159.250.246
+  port: 443
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
   tls: true
   flow: null
   network: ws
-  servername: ydyg0908.mynameiszt.eu.org
-- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
+  servername: xstack.mahanfixe.workers.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
   type: vless
-  server: www.visa.com.sg
-  port: 8443
-  uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+  server: 172.66.214.124
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   tls: true
   flow: null
   network: ws
-  servername: ydyg0908.mynameiszt.eu.org
+  servername: dfdgxdf.pages.dev
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D'
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  flow: null
+  network: ws
+  servername: site.check-looks.space
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.169.34
+  port: 443
+  uuid: 22424ee2-6fe3-42ca-9749-6d4c5a8acc82
+  tls: true
+  flow: null
+  network: ws
+  servername: tn1r.eu.cc
+- name: '%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AE%F0%9F%87%B6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D'
+  type: vless
+  server: 172.66.207.25
+  port: 2053
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  tls: true
+  flow: null
+  network: ws
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
